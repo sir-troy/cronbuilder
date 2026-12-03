@@ -90,7 +90,7 @@ h2{font:600 13px/1.2 var(--body);text-transform:uppercase;letter-spacing:.08em;c
 .chip{font:500 13px var(--body);border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:4px 11px;cursor:pointer}
 .chip:hover{color:var(--accent);border-color:var(--accent)}
 
-.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:stretch}.cols>.card{margin:0}
 @media (max-width:880px){.cols{grid-template-columns:1fr}}
 
 /* Builder */
@@ -169,7 +169,7 @@ td code,p code{white-space:nowrap;font-family:var(--mono);background:var(--bg);p
 <body>
 <div class="wrap">
   <header>
-    <h1>cron<span>/</span>builder</h1>
+    <h1><img class="tool-logo" src="logo.svg" alt="" width="40" height="40" style="width:1.15em;height:1.15em;vertical-align:-.18em;margin-right:.35em;border-radius:22%">cron<span>/</span>builder</h1>
     <p class="sub">Build, decode and test standard 5-field cron schedules.</p>
   </header>
 
