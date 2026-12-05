@@ -4,6 +4,15 @@ window.USEFUL_VERSION_LOG = {
   "app": "Cron Expression Builder",
   "entries": [
     {
+      "version": "1.1",
+      "date": "2026-12-04",
+      "notes": [
+        "An illustrated guide on the page: how it works, tips and common questions",
+        "Its own logo",
+        "Generator and Next runs cards line up"
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-11-27",
       "notes": [
